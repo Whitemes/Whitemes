@@ -1,13 +1,13 @@
 <div align="center">
   <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=800&height=70&duration=4000&lines=Hi+There!+👋;I'm+Johnny+RAMANANJATOVO;AI+Engineer;" alt="Typing SVG"/>
   <h3>
-    🚀 AI Engineer | ESIEE Paris graduate (2026)
+    🚀 AI Engineer | ESIEE Paris Graduate (Class of 2026)
   </h3>
   <h2>
-       <a href="https://whitemes.dev/"> My PORTFOLIO</a>
+    <a href="https://whitemes.dev/">My PORTFOLIO</a>
   </h2>
   <p>
-    <i>Putting <b>language models</b> inside <b>enterprise applications</b>, with rules, tests and guardrails.</i>
+    <i>Integrating <b>language models</b> into <b>enterprise applications</b>, with rules, tests, and guardrails.</i>
   </p>
   <p>
     <a href="https://linkedin.com/in/johnny-ramananjatovo" target="_blank">
@@ -28,16 +28,16 @@
 
 ## 👨‍💻 About Me
 
-I am a **AI Engineer**, graduated from **ESIEE Paris** (2026) after three years as an apprentice **SAP & AI developer** at **Worldline**, a European payments group. I build applications in Java, Python and TypeScript, and I integrate LLMs into enterprise workflows with rules, tests and guardrails around them.
+I am an **AI Engineer** and a **2026 ESIEE Paris graduate**, with three years of experience as an SAP & AI Developer apprentice at **Worldline**, a European payments group. I build applications using Java, Python, and TypeScript, and integrate LLMs into enterprise workflows with robust rules, testing, and guardrails.
 
-* 🔭 **Recent work:** AIRA, a performance-debt analysis tool for ABAP code on S/4HANA: the rules decide, the LLM explains.
-* 🌱 **Next:** Specialised Master's in **Data & Generative AI Engineering** at **EFREI** (work-study), from January 2027.
-* 🎓 **Education:** Engineering degree at **ESIEE Paris** (2026) | Bachelor's at **CNAM** (16.4/20).
+* 🔭 **Recent work:** AIRA, an ABAP performance debt analysis tool for S/4HANA: deterministic rules make the decisions, while the LLM generates the explanations.
+* 🌱 **Next:** Specialized Master's in **Data & Generative AI Engineering** at **EFREI** (work-study program), starting in January 2027.
+* 🎓 **Education:** Engineering degree from **ESIEE Paris** (2026) | Bachelor's degree from **CNAM** (16.4/20).
 * 🌍 **Languages:** 🇫🇷 Native | 🇬🇧 Fluent (TOEIC 925) | 🇲🇬 Native.
 
 ---
 
-## 🧠 Technical Arsenal
+## 🧠 Technical Skills
 
 <div align="center">
 
@@ -52,19 +52,19 @@ I am a **AI Engineer**, graduated from **ESIEE Paris** (2026) after three years 
 
 ## 💼 Professional Experience
 
-### 🏢 Apprentice SAP & AI Developer @ **Worldline**
-> *Sept 2023 – Sept 2026 | Puteaux | European payments group*
+### 🏢 SAP & AI Developer Apprentice @ **Worldline**
+> *Sep 2023 – Sep 2026 | Puteaux, France | European payments group*
 
-* 🤖 **AIRA (2025-2026):** performance-debt analysis of ABAP code on S/4HANA, owned end to end from scoping to a minimum viable product. ABAP Test Cockpit findings are classified and scored by a deterministic rule engine; a governed LLM layer (SAP Generative AI Hub) writes the explanations, never the decisions. Python/Flask on SAP BTP (Cloud Foundry), pytest.
-* 🔍 **AI-assisted code review (2024-2025):** ABAP code reviews assisted by AI, with a senior developer.
-* ⚙️ **Integration:** SAP Integration Suite (CPI) flows with Groovy, between internal applications and third-party software.
-* 🔄 **SAP licence management (2023-2024):** user licence monitoring tools in object-oriented ABAP (CDS Views, reporting), releases through Rev-Trac.
-* 🔧 **Corrective maintenance:** bug fixing on existing SAP ECC applications.
+* 🤖 **AIRA (2025–2026):** End-to-end development of an ABAP performance debt analysis tool for S/4HANA, from initial scoping to MVP delivery. ABAP Test Cockpit findings are classified and scored by a deterministic rule engine, while a governed LLM layer (SAP Generative AI Hub) generates explanations without making decisions. Developed with Python, Flask, SAP BTP (Cloud Foundry), and pytest.
+* 🔍 **AI-assisted code review (2024–2025):** AI-assisted ABAP code reviews in collaboration with a senior developer.
+* ⚙️ **Integration:** Development of SAP Integration Suite (CPI) integration flows using Groovy to connect internal applications with third-party systems.
+* 🔄 **SAP license management (2023–2024):** Development of user license monitoring tools in object-oriented ABAP (CDS Views and reporting), with releases managed through Rev-Trac.
+* 🔧 **Corrective maintenance:** Bug fixing and maintenance of existing SAP ECC applications.
 
-### 🏫 Apprentice Systems Developer @ **Institution Saint-Aspais**
-> *Sept 2022 – Aug 2023 | Melun*
+### 🏫 Systems Developer Apprentice @ **Institution Saint-Aspais**
+> *Sep 2022 – Aug 2023 | Melun, France*
 
-* 🛠️ Identity-management tools in C# (Active Directory), system administration automated with PowerShell.
+* 🛠️ Development of identity management tools in C# (Active Directory) and automation of system administration tasks using PowerShell.
 
 ---
 
@@ -82,7 +82,7 @@ I am a **AI Engineer**, graduated from **ESIEE Paris** (2026) after three years 
         <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" />
       </div>
       <p align="center">
-        Performance-debt analysis of ABAP code on S/4HANA. A deterministic rule engine classifies and scores, a governed LLM layer explains. Minimum viable product built at Worldline.
+        Analysis of ABAP performance debt on S/4HANA. A deterministic rule engine classifies and scores findings, while a governed LLM layer generates explanations. MVP developed at Worldline.
       </p>
       <p align="center">
         <img src="https://img.shields.io/badge/Private-Worldline-6E7681?style=for-the-badge" />
@@ -98,7 +98,7 @@ I am a **AI Engineer**, graduated from **ESIEE Paris** (2026) after three years 
         <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
       </div>
       <p align="center">
-        Private healthcare platform for hospital admission requests (end-of-studies project). Physician verification against the RPPS registry through FHIR (CamemBERT, Jaro-Winkler), clinic recommendation by multi-criteria scoring. REST API, functional lead in a 7-dev Scrum team.
+        Private healthcare platform for hospital admission requests (final-year project). Physician verification against the RPPS registry using FHIR (CamemBERT, Jaro-Winkler), and clinic recommendations based on multi-criteria scoring. REST API development and functional leadership within a seven-developer Scrum team.
       </p>
       <p align="center">
         <a href="https://gitlab.com/last-project-2025-litdhospi/lp_litdhospi">
@@ -117,7 +117,7 @@ I am a **AI Engineer**, graduated from **ESIEE Paris** (2026) after three years 
         <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" />
       </div>
       <p align="center">
-        Classifies free-text support tickets (category, priority, team) with a language model running locally. Personal data masked before the call, typed output, human validation below a confidence threshold.
+        Classifies free-text support tickets by category, priority, and team using a locally hosted language model. Personal data is masked before processing, outputs are structured, and human validation is required when confidence falls below a defined threshold.
       </p>
       <p align="center">
         <img src="https://img.shields.io/badge/Private_Repo-6E7681?style=for-the-badge&logo=github" />
@@ -132,7 +132,7 @@ I am a **AI Engineer**, graduated from **ESIEE Paris** (2026) after three years 
         <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
       </div>
       <p align="center">
-        Puzzle game reimplementation: dynamic rule engine, level parsing and game logic, then a web version with WebSockets deployed on Railway.
+        Reimplementation of the puzzle game, featuring a dynamic rule engine, level parsing, and game logic, followed by a WebSocket-based web version deployed on Railway.
       </p>
       <p align="center">
         <a href="https://babaisyou-production.up.railway.app">
@@ -152,7 +152,7 @@ I am a **AI Engineer**, graduated from **ESIEE Paris** (2026) after three years 
         <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" />
       </div>
       <p align="center">
-        Educational Android game, MVVM architecture.
+        Educational Android game built using the MVVM architecture.
       </p>
       <p align="center">
         <a href="https://github.com/Whitemes/WordrawidZ">
@@ -166,7 +166,7 @@ I am a **AI Engineer**, graduated from **ESIEE Paris** (2026) after three years 
         <img src="https://img.shields.io/badge/Java_NIO-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
       </div>
       <p align="center">
-        Non-blocking messaging system: public messages, P2P private connections, file transfer, custom network protocol.
+        Non-blocking messaging system featuring public messaging, peer-to-peer private connections, file transfers, and a custom network protocol.
       </p>
       <p align="center">
         <a href="https://github.com/Whitemes/ChatVaBien">
@@ -203,8 +203,8 @@ I am a **AI Engineer**, graduated from **ESIEE Paris** (2026) after three years 
   </table>
   <br/>
   <img src="https://whitemes-stats.vercel.app/api/top-langs/?username=Whitemes&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&bg_color=0D1117" alt="Top Languages" />
-  
+
   <br/><br/>
-  
+
   <img src="https://komarev.com/ghpvc/?username=Whitemes&style=for-the-badge&color=2e3440" alt="Profile Views"/>
 </div>
